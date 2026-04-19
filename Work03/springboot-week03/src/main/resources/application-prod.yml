@@ -1,0 +1,24 @@
+# 服务器配置
+server:
+  port: 8888  # 端口
+  servlet:
+    context-path: /api
+
+# Spring 应用配置
+spring:
+  application:
+    name: springboot-week03 生产环境
+
+# 自定义应用配置
+app:
+  name: 企业后台管理系统
+  version: 2.0.0
+  description: Spring Boot 3.5.11 实战项目
+  envs: {"dev","test","prod"}
+  author:
+    name: jxma
+    website: https://jxma.cn
+    email: <EMAIL>
+
+    tokens: 2000
+    enable:

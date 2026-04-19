@@ -1,0 +1,31 @@
+# 服务器配置
+server:
+  port: 8080  # 端口
+  servlet:
+    context-path: /api
+
+# Spring 应用配置
+spring:
+  application:
+    name: springboot-week03 开发环境
+#   配置数据库
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: local
+    name: root
+    password: 123456
+  # 配置 MySQL 驱动
+
+# 自定义应用配置
+app:
+  name: 企业后台管理系统
+  version: 2.0.0
+  description: Spring Boot 3.5.11 实战项目
+  envs: {"dev","test","prod"}
+  author:
+    name: jxma
+    website: https://jxma.cn
+    email: <EMAIL>
+
+    tokens: 2000
+    enable:
