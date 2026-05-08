@@ -1,0 +1,16 @@
+package top.jxma.springbootweek07.sms;
+
+/**
+ * 短信验证码在 Redis 中的 key 规则
+ */
+public final class SmsRedisKey {
+
+    public static final String PREFIX = "week07:sms:code:";
+
+    private SmsRedisKey() {
+    }
+
+    public static String ofPhone(String phone) {
+        return PREFIX + phone;
+    }
+}
